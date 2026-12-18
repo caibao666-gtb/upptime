@@ -4,18 +4,20 @@
     "url": "https://acrylicedge.com",
     "icon": "https://icons.duckduckgo.com/ip3/acrylicedge.com.ico",
     "slug": "acrylic-edge",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 712,
-    "timeDay": 1066,
-    "timeWeek": 793,
-    "timeMonth": 618,
-    "timeYear": 712,
-    "dailyMinutesDown": {}
+    "time": 705,
+    "timeDay": 720,
+    "timeWeek": 833,
+    "timeMonth": 610,
+    "timeYear": 705,
+    "dailyMinutesDown": {
+      "2026-12-18": 0
+    }
   },
   {
     "name": "AlloyBuckle",
@@ -30,7 +32,7 @@
     "uptimeYear": "100.00%",
     "time": 1261,
     "timeDay": 1182,
-    "timeWeek": 1067,
+    "timeWeek": 1069,
     "timeMonth": 1223,
     "timeYear": 1261,
     "dailyMinutesDown": {}
